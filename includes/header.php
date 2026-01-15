@@ -10,6 +10,5 @@
     <div class="container">
         <header>
             <h1>PHP Built-in String Functions</h1>
-    
         </header>
         <main>
